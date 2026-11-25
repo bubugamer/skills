@@ -1,0 +1,19 @@
+{
+  "source": "upstream-adapted",
+  "origin": "https://github.com/garrytan/gstack/tree/719b1f59f03e8490abc2c7f727128c96c3ed4fe6/review",
+  "source_sha256": "c21a6f51a4c45f7aa86e8c9ef141cefb11f5110e33cd1e1da347ac6ecc8ef68b",
+  "snapshot_date": "2026-11-25",
+  "upstream_commit": "719b1f59f03e8490abc2c7f727128c96c3ed4fe6",
+  "upstream_version": "1.103.3.0",
+  "adaptation": "保留完整上游 Codex 英文流程及 QA 参考资源于固定私有运行目录；本仓库提供短加载入口并共用已有 plan-eng-review launcher，独立绑定 review 版本和状态。默认报告审查发现、修复由用户决定；明确计划符合度与实际效果分别取证，支持显式基线及超过50项的分批审查，当前授权优先，不新增其他技能、代理或外部模型授权，中文回复。保留上游 allow_implicit_invocation: true。",
+  "adapted_at": "2026-11-25",
+  "adapted_entrypoint_sha256": "8280b889c244304491f29a320fe04e0383a92240e93415850c67a4c33af83a0d",
+  "runtime_spec_sha256": "98efaaeb1b4c25f289e2f8923c9971ae6012f3f36bb7199e2d646fe3b5814575",
+  "upstream_license_sha256": "e56fbb5b3d95756f3fa1cfefa24732ec79f18ece1ad08a4e79e00df57e8b198c",
+  "upstream_notice_sha256": "bba8c7645c1e64e95b4c5d7faae7ac7d8f04f8b30cad39c6fd633e267495d962",
+  "admission": {
+    "status": "user-approved",
+    "date": "2026-11-25",
+    "basis": "用户比较 gstack review 与 Matt code-review 后明确表示「好的，那就给我安装review吧，同时纳入到项目里面」，批准仅接入 review，用于实施后的计划核对、代码审查与效果验证。"
+  }
+}

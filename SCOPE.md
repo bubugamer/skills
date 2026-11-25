@@ -47,3 +47,5 @@ read 负责日常阅读与阅读事务；teach 是用户明确选择的独立系
 2026-11-02 用户在比较方案审查用途和运行要求后明确批准安装 gstack plan-eng-review，纳入 engineering，仅接入这一项。完整上游 Codex 流程与共享工具在独立固定运行目录，仓库提供可配置入口并要求中文回复；当前仓库及本地各 23 项入口，外部说明 2 项。其他 gstack 技能未获准纳入；额外模型、代理和方案整改仍按当前任务授权执行。
 
 2026-11-04 用户明确批准安装并接入 Matt Pocock 的 handoff，归 productivity，沿用手动调用。用于生成可由下一会话或 agent 读取的交接文档。仓库入口增至 24 项。
+
+2026-11-25 用户比较 gstack review 与 Matt code-review 后明确批准「安装review吧，同时纳入到项目里面」。仅纳入 engineering/review 并安装本地，完整英文上游 Codex 流程及 QA 配套资源在独立私有运行目录；默认只报告审查与验证，修复按用户当前授权决定，中文回复。复用已有 plan-eng-review launcher，不安装整套 gstack 或另行注册 QA。此项为按需外部扩展，不改变第一轮与 Matt 历史盘点。

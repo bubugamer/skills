@@ -815,11 +815,11 @@
       "dependencies": [],
       "release": true,
       "release_reason": "用户明确要求安装；只接入该项，上游默认允许自动选择，也可手动指定。",
-      "updated_at": "2026-11-02",
+      "updated_at": "2026-11-25",
       "reason": "用户希望同时检查方案合理性与原代码涉及的整改范围，阅读比较后批准安装。保留 gstack 固定版本的完整 Codex 审查流程，个人入口仅负责运行依赖、当前授权和中文回复；共享运行文件与个人路径在外部维护。见 [纳入记录](../audit/plan-eng-review-adoption.md)。",
       "example": "用 plan-eng-review 对照当前仓库审查这份整改方案，查清必要改动、调用方和遗漏，先只审查。",
       "done": "对照选定版本的代码和测试，给出方案判断、直接与连带整改范围、证据、待决定事项及验证方式；未知项和未执行覆盖明确列出。",
-      "compare": "grilling（澄清想法与取舍）；codebase-design（Matt 待审设计方法）；code-review（Matt 待审，检查已实施的代码改动）",
+      "compare": "grilling（澄清想法与取舍）；plan-eng-review（实施前结合原代码审查方案）；review（实施后核对原计划、代码与效果）",
       "inputs": "方案全文、目标仓库和分支或版本；外部固定 gstack 运行文件、Bun 1.4.2、Git、Bash 与 Python 3，绑定见技能内 references/runtime.md；Codex 上游适配仍为 experimental，本次未运行真实业务方案评测",
       "review": {
         "status": "user-approved",
@@ -845,6 +845,57 @@
       ],
       "previous_names": [
         "gstack-plan-eng-review"
+      ]
+    },
+    {
+      "name": "review",
+      "category": "engineering",
+      "purpose": "对照原计划审查已实施代码并验证预期效果",
+      "decision": "keep",
+      "source": "upstream-adapted",
+      "origin": "https://github.com/garrytan/gstack/tree/719b1f59f03e8490abc2c7f727128c96c3ed4fe6/review",
+      "source_sha256": "c21a6f51a4c45f7aa86e8c9ef141cefb11f5110e33cd1e1da347ac6ecc8ef68b",
+      "path": "skills/engineering/review",
+      "manual": false,
+      "interface": {
+        "display_name": "Review",
+        "short_description": "Review implemented code, plan coverage and actual results"
+      },
+      "dependencies": [
+        "plan-eng-review"
+      ],
+      "release": true,
+      "release_reason": "用户明确批准纳入个人项目并安装本地，仅限 review；保留上游 Codex 自动选择，也可手动指定。",
+      "updated_at": "2026-11-25",
+      "reason": "用户希望在代码优化完成后核对原方案、连带整改范围与实际效果。采用 gstack 固定版本的完整 Codex 审查及验证方法；默认只报告发现和建议，修复由用户决定。共享 QA 文档为运行参考，不另装 QA 技能。来源、个人适配与验证范围见 [纳入记录](../audit/review-adoption.md)。",
+      "example": "对照原整改方案审查当前代码，逐项核对执行情况、调用方与实际效果；先只审查。",
+      "done": "审查基线与范围明确；计划条目状态、代码发现和实际验证分别给证据，遗漏与阻塞保留；输出中文结论及建议，是否修复按用户当前授权决定。",
+      "compare": "plan-eng-review（实施前结合原代码审查方案）；review（实施后核对计划、代码与效果）；Matt code-review 仍为按需参考候选",
+      "inputs": "目标仓库、比较基线或分支、改动和原方案；没有方案时明确无法核对计划符合度。外部固定 gstack 运行文件、Bun 1.4.2、Git、Bash、Python 3，以及复用的 plan-eng-review launcher，绑定见 references/runtime.md。实际验证所需项目环境按当前权限使用；缺失覆盖如实报告",
+      "review": {
+        "status": "user-approved",
+        "admission_status": "user-approved",
+        "approved_at": "2026-11-25",
+        "approval_basis": "用户比较 gstack review 与 Matt code-review 后明确表示「好的，那就给我安装review吧，同时纳入到项目里面」，批准仅接入 review，用于实施后的计划核对、代码审查与效果验证。",
+        "audit": "docs/audit/review-adoption.md",
+        "verified_scope": "核对隔离下载与固定原文、完整 Codex 文档及 QA 参考指纹、共享 launcher 回归、必要工具、安装冲突保护和 Codex 实际发现。八条行为场景仅为定义，未执行真实业务代码审查或独立模型评测。"
+      },
+      "usage_scenarios": [
+        {
+          "situation": "代码优化完成，核对是否按原方案整改并达到目标",
+          "prompt": "$review 对照这份原方案审查当前代码，逐项核对完成情况、影响范围和实际效果，先只报告问题。",
+          "assistance": "读取方案及改动、追踪相关调用方，执行可用且已授权的检查；分别判断计划符合度、代码风险与效果证据。",
+          "result": "有证据的计划核对表、优先级明确的问题和验证结果；未验证事项保留。"
+        },
+        {
+          "situation": "准备合并代码，检查测试之外的遗漏与回归风险",
+          "prompt": "$review 审查这个分支相对指定基线的改动，包括选定的未提交文件，检查调用方和回归风险，修复前先让我决定。",
+          "assistance": "按完整上游清单审查差异及相邻路径，核对测试与实际功能验证，并说明缺失的环境或覆盖。",
+          "result": "可定位的代码发现、复现或检查证据，以及明确的审查范围和剩余风险。"
+        }
+      ],
+      "previous_names": [
+        "gstack-review"
       ]
     },
     {
@@ -1137,7 +1188,7 @@
       "path": "skills/productivity/ask-skills",
       "manual": true,
       "dependencies": [],
-      "updated_at": "2026-11-04",
+      "updated_at": "2026-11-25",
       "review": {
         "status": "user-approved",
         "admission_status": "user-approved",
@@ -1170,5 +1221,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-04"
+  "updated_at": "2026-11-25"
 }

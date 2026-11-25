@@ -138,6 +138,21 @@ def main():
         (native_conflict / 'gstack-plan-eng-review').mkdir()
         run(installer, '--target', native_conflict, '--skill', 'plan-eng-review', '--apply', expected=2)
         assert not (native_conflict / 'plan-eng-review').exists()
+        review_target = base / 'implementation-review-only'
+        run(installer, '--target', review_target, '--skill', 'review', '--apply')
+        assert sorted(p.name for p in review_target.iterdir()) == ['review'], 'One approved entry must not register the gstack collection'
+        review_link = review_target / 'review'
+        assert review_link.resolve() == ROOT / 'skills/engineering/review'
+        assert yaml.safe_load((review_link / 'agents/openai.yaml').read_text())['policy']['allow_implicit_invocation'] is True
+        run(review_link / 'scripts/runtime.py', 'check', '--config', base / 'absent-review-binding.json', expected=2)
+        assert not (base / 'absent-review-binding.json').exists()
+        review_conflict = base / 'native-review-conflict'
+        (review_conflict / 'gstack-review').mkdir(parents=True)
+        review_sentinel = review_conflict / 'gstack-review/keep.txt'
+        review_sentinel.write_text('Preserve this separately managed upstream review.')
+        run(installer, '--target', review_conflict, '--skill', 'review', '--apply', expected=2)
+        assert not (review_conflict / 'review').exists()
+        assert review_sentinel.read_text() == 'Preserve this separately managed upstream review.'
         matt_writing = base / 'matt-writing'
         writing_names = ['writing-fragments', 'writing-shape', 'writing-beats', 'writing-for-agents']
         writing_args = [part for name in writing_names for part in ['--skill', name]]
@@ -277,7 +292,7 @@ def main():
     run(ROOT / 'skills/engineering/ui-ux-pro-max/scripts/test_tools.py')
     run(ROOT / 'skills/engineering/skill-creator/scripts/test_evaluation.py')
     run(ROOT / 'skills/engineering/plan-eng-review/scripts/test_runtime.py')
-    print('Passed: admission checks across all sources, approved manual ask-skills, four Matt writing skills, grilling and plan-eng-review, safe single-skill installation and native/legacy aliases, preserved invocation policies, reviewed references, research/UI preservation, skill-creator preview and existing-creator conflict protection, candidate exclusions, unchanged user files, 14 PARA, 16 wiki, 9 research-record, 9 UI-adapter, 15 evaluation-tool and 7 plan-review-runtime tests.')
+    print('Passed: admission checks across all sources, approved manual ask-skills, four Matt writing skills, grilling, plan-eng-review and review, safe single-skill installation and native/legacy aliases, preserved invocation policies, reviewed references, research/UI preservation, skill-creator preview and existing-creator conflict protection, candidate exclusions, unchanged user files, 14 PARA, 16 wiki, 9 research-record, 9 UI-adapter, 15 evaluation-tool and 8 shared-review-runtime tests.')
     return 0
 
 

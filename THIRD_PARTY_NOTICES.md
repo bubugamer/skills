@@ -19,3 +19,5 @@ skill-creator 的创建及评测方法参考 [Anthropic skills](https://github.c
 2026-11-02 用户确认安装 [garrytan/gstack plan-eng-review](https://github.com/garrytan/gstack/tree/1a22ae96520b99d3119ce9d3e5c76b43e60ccc3c/plan-eng-review)，固定版本 1.92.68。个人仓库保留 MIT（Copyright 2026 Garry Tan）、ORIGIN.json 及上游 NOTICE 来源资料；完整上游 Codex 生成内容、共享工具及依赖许可在外部运行目录维护。本仓库仅提供个人集合加载和运行环境适配，不声称为未经修改的上游发行版，不复制发布其他 gstack 技能。
 
 2026-11-04 用户确认接入 [Matt Pocock 的 handoff](https://github.com/mattpocock/skills/tree/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/productivity/handoff)。保留 MIT、原作者版权及英文交接流程。调用设置映射到 Codex，技能选择表述适配接收方所在环境，末尾追加 Reply in Chinese.。
+
+2026-11-25 用户批准接入 [garrytan/gstack review](https://github.com/garrytan/gstack/tree/719b1f59f03e8490abc2c7f727128c96c3ed4fe6/review)，固定版本 1.103.3.0。保留 MIT（Copyright 2026 Garry Tan）、原入口与运行文档指纹；完整 Codex 英文审查、QA 参考、脚本及依赖许可在私有固定运行目录。个人入口适配 report-only、中文回复、显式基线与完整计划覆盖，并复用既有 launcher；不声称未经修改的上游发行版，不发布其他 gstack 技能。

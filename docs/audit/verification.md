@@ -774,3 +774,21 @@ skill-creator 仍 under-review，当前只提出“日常创建沿用系统，�
 | Codex 配置安装前后指纹 | 一致。 |
 
 本次验证覆盖来源、调用策略、安装和发现。三条交接行为场景为用例定义，等待实际调用验证。
+
+## 2026-11-25 review 获准纳入与单项安装
+
+用户比较两项代码审查方法后明确批准安装 review 并纳入项目。采用 gstack 1.103.3.0 固定提交 719b1f59f03e8490abc2c7f727128c96c3ed4fe6，保留完整上游 Codex 英文流程与必要 QA 配套参考；个人入口适配为默认只报告、中文回复、显式基线与完整计划覆盖。不执行整套 setup 或另行注册 QA。
+
+| 实际输入或检查 | 实际结果 | 覆盖与限制 |
+| --- | --- | --- |
+| 系统 skill-installer 隔离下载 review 与完整固定源码比较 | SKILL.md 字节一致；原文 SHA-256 c21a6f51a4c45f7aa86e8c9ef141cefb11f5110e33cd1e1da347ac6ecc8ef68b | 来源、MIT 和 NOTICE 指纹记录于 ORIGIN.json |
+| 上游生成器，Codex host；合并手写配套资源，生成文件优先 | 运行检查 ready；53 项必要资源存在，36 份文档指纹匹配，Bun 1.4.2 | 包含兄弟 QA sections 和报告模板，均在技能发现范围之外 |
+| 共用 launcher 的八项测试 | 全部通过 | 原有缺失资源、版本、路径、环境等七项回归及新增独立 skill spec/binding 选择；不启动模型 |
+| 通过 review launcher 读取环境、配置、paths 及工具用法 | 工作目录保持；私有 Bun 和状态生效；配置为 telemetry off、update_check false、auto_upgrade false、codex_reviews disabled、proactive off、cross_project_learnings false | review-log 不支持 --help，按实际 usage 退出 2 核对；其他帮助与路径读取退出 0，无安装故障 |
+| 临时 Git 仓库：基线后删除一条测试断言，另加未跟踪测试文件；运行 gstack-gate-diff | 两个测试文件均进入扫描，退出 0；前后 Git 状态一致 | 证明配套扫描覆盖这些输入并保持文件；不证明真实代码审查判断正确 |
+| 正常安装器 preview、apply、重复 apply | 预览无冲突；创建 1 个链接；重复创建 0 个 | smoke 另在隔离目录验证仅装 review，原生 gstack-review 冲突被阻断且原文件保留 |
+| Codex app-server skills/list 强制刷新，仓库与主目录两处 | 两处均发现新入口 bubugamer-skills:review 启用、源码路径正确、0 加载错误 | 无另行注册的 gstack-review 或 QA；完整发现响应留在本机 |
+| validate.py、smoke_test.py、sync_catalog.py --check、git diff --check | 通过 | smoke 含 71 项脚本单元测试与安装、准入和保留检查；不等于模型行为评测 |
+| 原有 plan-eng-review 绑定与用户 Codex 配置指纹 | 保持；原方案审查运行检查仍 ready | 共用代码仅增加显式入口参数，不升级其上游版本 |
+
+八条 review 行为场景及一条路由场景为定义，尚未执行真实业务代码审查、独立模型评测或触发率测量。上游 Codex 支持仍为 experimental。源代码原有的未提交工作保留，发布限定为本次 review 接入，不连带发布其他工作。个人路径、工具输出和发现响应只保留在本机安装资料。

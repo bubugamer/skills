@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Exercise runtime isolation, pin failures and an actual child-shell environment."""
 import hashlib
+import contextlib
+import io
 import json
 import os
 from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import runtime
 
@@ -71,6 +74,18 @@ class RuntimeTests(unittest.TestCase):
         self.assertEqual(result.returncode, 2)
         self.assertIn('Runtime unavailable', result.stderr)
         self.assertFalse(missing.exists())
+
+    def test_shared_launcher_uses_selected_skill_spec_and_binding(self):
+        skill = self.base / 'selected-skill'
+        (skill / 'references').mkdir(parents=True)
+        (skill / 'references/runtime-spec.json').write_text(json.dumps(self.spec))
+        binding = self.base / 'selected-binding.json'
+        binding.write_text(json.dumps(self.config))
+        output = io.StringIO()
+        with patch('sys.argv', ['runtime.py', 'check']), contextlib.redirect_stdout(output):
+            self.assertEqual(runtime.main(skill, binding), 0)
+        self.assertEqual(json.loads(output.getvalue())['entrypoint'], str(self.root.resolve() / 'entry.md'))
+        self.assertFalse((self.base / 'state').exists())
 
 
 if __name__ == '__main__':

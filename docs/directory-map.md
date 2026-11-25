@@ -1,6 +1,6 @@
 # 目录与文件清单
 
-整理日期：2026-11-04。当前 24 个仓库技能入口，engineering 4 项、productivity 17 项、misc 3 项。另有 agent-browser、find-skills 两项外部说明。已确认保留 26 项，第一轮原有 32 项已处理完毕，待审 0。Matt 第二批已纳入 6 项，其余 30 项留作按需查阅。gstack plan-eng-review 单列为其他外部引入。见 [审查清单](audit/review-checklist.md)。
+整理日期：2026-11-25。当前 25 个仓库技能入口，engineering 5 项、productivity 17 项、misc 3 项。另有 agent-browser、find-skills 两项外部说明。已确认保留 27 项，第一轮原有 32 项已处理完毕，待审 0。Matt 第二批已纳入 6 项，其余 30 项留作按需查阅。gstack plan-eng-review 与 review 单列为其他外部引入。见 [审查清单](audit/review-checklist.md)。
 
 ## 整理记录（历史）
 
@@ -30,14 +30,14 @@
 
 | 目录 | 本仓库技能源码 | 只记录使用说明的外部能力 |
 | --- | --- | --- |
-| engineering | deepcoffee-dev、ui-ux-pro-max、skill-creator、plan-eng-review | agent-browser |
-| productivity | remind、read、teach、para、site-unlocker、social-feed、wiki、writing-styles、wait-what、ask-skills、deep-research、writing-fragments、writing-shape、writing-beats、writing-for-agents、grilling、handoff | find-skills |
+| engineering | deepcoffee-dev、ui-ux-pro-max、skill-creator、plan-eng-review、review | agent-browser |
+| productivity | remind、read、teach、para、site-unlocker、writing-styles、wait-what、wiki、social-feed、deep-research、writing-fragments、writing-shape、writing-beats、writing-for-agents、grilling、handoff、ask-skills | find-skills |
 | misc | akshare-api、tdx-api、yt-dlp-download | 暂无 |
 | deprecated | 暂无 | 暂无 |
 
 domain-modeling、diagnosing-bugs 未获用户逐项确认，已撤回。两项仅在 [上游候选审查](audit/upstream-skills.md) 中保留链接，不计入当前集合。teach 已获明确确认，继续保留；wait-what 是原有技能。
 
-已取消 in-progress 目录。deepcoffee-dev 已按用户确认恢复六类能力与配套规则，三个现有脚本仍为本地运行依赖，现已审阅通过；social-feed 的工具定位和登录处理仍有已知问题。wiki 已获用户确认，完成更名与只读检查工具改造；真实站点与公开过滤仍由知识库项目验证。当前默认发布 24 项，四项 Matt 写作技能及 grilling 已获准纳入；skill-creator 已按用户最终决定保留创建、维护与评测的一体入口；ui-ux-pro-max 已确认个人适配入口并纳入清单，外部运行依赖单独配置；deepcoffee-dev 已获用户确认并纳入清单，保持手动调用；deep-research 重写后纳入默认清单，正常自动选择。
+已取消 in-progress 目录。deepcoffee-dev 已按用户确认恢复六类能力与配套规则，三个现有脚本仍为本地运行依赖，现已审阅通过；social-feed 的工具定位和登录处理仍有已知问题。wiki 已获用户确认，完成更名与只读检查工具改造；真实站点与公开过滤仍由知识库项目验证。当前默认发布 25 项，四项 Matt 写作技能及 grilling 已获准纳入；skill-creator 已按用户最终决定保留创建、维护与评测的一体入口；ui-ux-pro-max 已确认个人适配入口并纳入清单，外部运行依赖单独配置；deepcoffee-dev 已获用户确认并纳入清单，保持手动调用；deep-research 重写后纳入默认清单，正常自动选择。
 
 ## 文件职责
 
@@ -65,7 +65,7 @@ domain-modeling、diagnosing-bugs 未获用户逐项确认，已撤回。两项�
 
 ## 完整文件树
 
-以下为本次整理后的文件快照，省略 Git 内部数据和本地缓存。审查快照不属于可安装技能。
+以下为 2026-11-25 的文件快照，省略 Git 内部数据和本地缓存。审查快照不属于可安装技能。
 
 ```text
 skills/（仓库根目录）
@@ -112,6 +112,7 @@ skills/（仓库根目录）
 │   │   ├── pdf-review.md
 │   │   ├── plan-eng-review-adoption.md
 │   │   ├── reading-learning-review.md
+│   │   ├── review-adoption.md
 │   │   ├── review-checklist.md
 │   │   ├── scenarios.md
 │   │   ├── screenshot-review.md
@@ -135,6 +136,7 @@ skills/（仓库根目录）
 │   │   ├── agent-browser.md
 │   │   ├── deepcoffee-dev.md
 │   │   ├── plan-eng-review.md
+│   │   ├── review.md
 │   │   ├── skill-creator.md
 │   │   └── ui-ux-pro-max.md
 │   ├── misc/
@@ -204,6 +206,19 @@ skills/（仓库根目录）
 │   │   │   ├── scripts/
 │   │   │   │   ├── runtime.py
 │   │   │   │   └── test_runtime.py
+│   │   │   ├── LICENSE.txt
+│   │   │   ├── ORIGIN.json
+│   │   │   └── SKILL.md
+│   │   ├── review/
+│   │   │   ├── agents/
+│   │   │   │   └── openai.yaml
+│   │   │   ├── evals/
+│   │   │   │   └── evals.json
+│   │   │   ├── references/
+│   │   │   │   ├── runtime-spec.json
+│   │   │   │   └── runtime.md
+│   │   │   ├── scripts/
+│   │   │   │   └── runtime.py
 │   │   │   ├── LICENSE.txt
 │   │   │   ├── ORIGIN.json
 │   │   │   └── SKILL.md

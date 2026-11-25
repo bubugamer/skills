@@ -58,14 +58,14 @@ def environment(info):
     return env
 
 
-def main():
+def main(skill_root=SKILL, default_config=DEFAULT_CONFIG):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['check', 'shell'])
-    parser.add_argument('--config', type=Path, default=DEFAULT_CONFIG)
+    parser.add_argument('--config', type=Path, default=default_config)
     args = parser.parse_args()
     try:
         config = json.loads(args.config.expanduser().read_text())
-        spec = json.loads((SKILL / 'references/runtime-spec.json').read_text())
+        spec = json.loads((skill_root / 'references/runtime-spec.json').read_text())
         info = verify(config, spec)
     except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
         print('Runtime unavailable: ' + str(exc) + '. See references/runtime.md.', file=sys.stderr)

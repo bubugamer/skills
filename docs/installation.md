@@ -131,3 +131,9 @@ skill-creator 的离线辅助工具需 Python 3 和 PyYAML（见技能内 requir
 ## 2026-11-02 追加 plan-eng-review
 
 本次按用户明确批准只接入这一项。上游默认整套安装器未执行，使用其 Codex 生成器和完整配套运行文件，个人入口负责读取固定版本与每个子进程的工具环境。机器间迁移需要重新配置私有运行绑定，见 [运行说明](../skills/engineering/plan-eng-review/references/runtime.md)；公开源码不携带本机路径。检查与发现结果见 [验证记录](audit/verification.md)。
+
+## 2026-11-25 追加 review
+
+用户明确批准项目收录与本地安装。先执行 `python3 scripts/install.py --skill review` 预览，再用 `--apply` 创建 1 个链接；重复安装创建 0 个。Codex 强制刷新后，在仓库目录和用户主目录均发现 `bubugamer-skills:review` 启用、来源正确、0 加载错误，没有重复原生入口。
+
+完整固定上游流程及必要 QA 参考在私有运行目录，仅注册个人 review。其 launcher 复用已批准的 plan-eng-review；两项运行版本和可变状态独立。默认只报告审查与验证结果，修复按用户当前授权。运行绑定见 [说明](../skills/engineering/review/references/runtime.md)，实际检查见 [验证记录](audit/verification.md)。已有安装和 Codex 配置保持。
