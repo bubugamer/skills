@@ -21,3 +21,5 @@ skill-creator 的创建及评测方法参考 [Anthropic skills](https://github.c
 2026-11-04 用户确认接入 [Matt Pocock 的 handoff](https://github.com/mattpocock/skills/tree/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/productivity/handoff)。保留 MIT、原作者版权及英文交接流程。调用设置映射到 Codex，技能选择表述适配接收方所在环境，末尾追加 Reply in Chinese.。
 
 2026-11-25 用户批准接入 [garrytan/gstack review](https://github.com/garrytan/gstack/tree/719b1f59f03e8490abc2c7f727128c96c3ed4fe6/review)，固定版本 1.103.3.0。保留 MIT（Copyright 2026 Garry Tan）、原入口与运行文档指纹；完整 Codex 英文审查、QA 参考、脚本及依赖许可在私有固定运行目录。个人入口适配 report-only、中文回复、显式基线与完整计划覆盖，并复用既有 launcher；不声称未经修改的上游发行版，不发布其他 gstack 技能。
+
+2026-11-29 用户批准引入 [Superpowers subagent-driven-development](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development)。固定版本 7.0.2，保留作者 Jesse Vincent 的 MIT 许可。完整英文流程与配套文件保存在私有上游 checkout，公共仓库提供 Codex 入口和适配。

@@ -137,3 +137,7 @@ skill-creator 的离线辅助工具需 Python 3 和 PyYAML（见技能内 requir
 用户明确批准项目收录与本地安装。先执行 `python3 scripts/install.py --skill review` 预览，再用 `--apply` 创建 1 个链接；重复安装创建 0 个。Codex 强制刷新后，在仓库目录和用户主目录均发现 `bubugamer-skills:review` 启用、来源正确、0 加载错误，没有重复原生入口。
 
 完整固定上游流程及必要 QA 参考在私有运行目录，仅注册个人 review。其 launcher 复用已批准的 plan-eng-review；两项运行版本和可变状态独立。默认只报告审查与验证结果，修复按用户当前授权。运行绑定见 [说明](../skills/engineering/review/references/runtime.md)，实际检查见 [验证记录](audit/verification.md)。已有安装和 Codex 配置保持。
+
+## 2026-11-29 追加 subagent-driven-development
+
+私有运行目录保留 Superpowers 7.0.2 的固定 checkout，使用个人仓库中的入口手动调用。新机器先按 [运行说明](../skills/engineering/subagent-driven-development/references/runtime.md) 准备上游文件，再用 `python3 scripts/install.py --skill subagent-driven-development` 预览，确认无冲突后追加 `--apply`。Codex 会话需要可用的子代理工具。

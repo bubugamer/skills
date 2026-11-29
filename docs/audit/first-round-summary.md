@@ -6,16 +6,16 @@
 
 | 类型 | 数量 | 内容 |
 | --- | --- | --- |
-| engineering 已确认保留 | 6 | deepcoffee-dev、ui-ux-pro-max、skill-creator、plan-eng-review、review；agent-browser 为外部使用说明 |
+| engineering 已确认保留 | 7 | deepcoffee-dev、ui-ux-pro-max、skill-creator、plan-eng-review、review、subagent-driven-development；agent-browser 为外部使用说明 |
 | productivity 已确认保留 | 18 | remind、read、teach、para、site-unlocker、writing-styles、wait-what、wiki、social-feed、deep-research、writing-fragments、writing-shape、writing-beats、writing-for-agents、grilling、handoff、ask-skills；find-skills 为外部使用说明 |
 | misc 已确认保留 | 3 | akshare-api、tdx-api、yt-dlp-download |
 | 原有技能迁出 | 1 | brief：方法和消息源已移到独立定时任务项目，尚未创建调度 |
 | 官方能力跳过 | 14 | 按用户要求直接沿用 OpenAI 官方来源，不纳入个人库；[逐项名单](openai-official-exclusions.md) |
 | 第一轮待审 | 0 | 无 |
 
-原有保留 17 项 + brief 迁出 1 项 + 官方跳过 14 项 = 原有 32 项。teach 是提前确认引入的能力，ask-skills 随后获用户明确批准加入，2026-10-21 四项 Matt 写作技能获准纳入，2026-10-29 再纳入 grilling，另有 2026-11-02 用户批准的 gstack plan-eng-review，2026-11-04 再纳入 Matt handoff，当前已确认保留共 27 项。
+原有保留 17 项 + brief 迁出 1 项 + 官方跳过 14 项 = 原有 32 项。teach 是提前确认引入的能力，ask-skills 随后获用户明确批准加入，2026-10-21 四项 Matt 写作技能获准纳入，2026-10-29 再纳入 grilling，另有 2026-11-02 用户批准的 gstack plan-eng-review，2026-11-04 再纳入 Matt handoff，当前已确认保留共 28 项。
 
-当前 catalog 共 27 项：25 项有仓库入口，2 项只登记外部能力。25 项入口中含已获准的体系维护入口 ask-skills。README 和使用页收录 27 项已确认技能的 61 个代表场景，场景定义不冒称已执行评测。
+当前 catalog 共 28 项，26 项有仓库入口，2 项登记外部能力。README 和使用页收录 63 个代表场景。已确认条目含体系维护入口 ask-skills。
 
 ## 最终决定
 
@@ -38,3 +38,5 @@ Matt 第二批原有 36 项候选，已纳入四项写作技能、grilling 和 h
 2026-11-02 gstack plan-eng-review 经用户明确批准后单列外部扩展，不改变第一轮或 Matt 第二批计数；当前接入 23 项仓库入口。见 [纳入记录](plan-eng-review-adoption.md)。
 
 2026-11-25 用户批准 gstack review 纳入并安装，归 engineering，用于实施后核对原计划与实际效果；不改变第一轮或 Matt 历史盘点。见 [纳入记录](review-adoption.md)。
+
+2026-11-29 用户明确批准 Superpowers subagent-driven-development，归 engineering 并安装本地。用于按已审定计划逐项测试、开发和独立审查，保留恢复记录。关键验收失败时保留阻塞，中文回复。 [纳入记录](subagent-driven-development-adoption.md)。

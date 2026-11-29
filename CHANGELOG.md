@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-29
+
+- 纳入并安装 Superpowers subagent-driven-development，用于逐项开发、独立审查与验证记录。支持从原计划恢复进度。
+
 ## 2026-11-25
 
 - 用户明确批准将 gstack review 纳入 engineering 并安装本地；保留完整固定英文审查与 QA 验证参考，默认只报告，修复按当前授权。独立私有运行绑定复用既有 launcher，保留原 plan-eng-review 运行版本。

@@ -1,0 +1,17 @@
+{
+  "source": "upstream-adapted",
+  "origin": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development",
+  "source_sha256": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
+  "snapshot_date": "2026-11-29",
+  "upstream_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "upstream_version": "7.0.2",
+  "adaptation": "完整 Superpowers 英文流程、模板、脚本及共享参考在固定私有 checkout。个人入口手动调用并要求中文回复。按当前 Codex 工具和项目授权派发，关键验收未过保留阻塞，保留任务台账供恢复，发布、合并及清理由当前授权决定。仅注册用户已批准的入口。",
+  "adapted_at": "2026-11-29",
+  "adapted_entrypoint_sha256": "c65e4d3d708cd8640426f5dbddbce12fe614035e9312a7ca36141ce59c181a0e",
+  "upstream_license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+  "admission": {
+    "status": "user-approved",
+    "date": "2026-11-29",
+    "basis": "用户比较分步开发流程后明确要求安装 subagent-driven-development，并加入其 GitHub 技能仓库。"
+  }
+}

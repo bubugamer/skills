@@ -25,6 +25,7 @@
     "./skills/engineering/skill-creator",
     "./skills/engineering/plan-eng-review",
     "./skills/engineering/review",
+    "./skills/engineering/subagent-driven-development",
     "./skills/productivity/writing-fragments",
     "./skills/productivity/writing-shape",
     "./skills/productivity/writing-beats",

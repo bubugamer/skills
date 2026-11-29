@@ -1,6 +1,6 @@
 # Codex 调用策略
 
-当前已接入25项仓库技能。2026-11-04 新增手动入口 `$bubugamer-skills:handoff`。此前 2026-11-02 追加 plan-eng-review，保持上游 Codex 自动选择设置，也可用 $bubugamer-skills:plan-eng-review 手动指定。此前 2026-10-29 追加用户明确批准的 grilling，保持上游正常自动选择，也可用 $bubugamer-skills:grilling 手动指定。此前 2026-10-21 用户授权的本机统一接入已完成：21 个已确认技能链接到仓库源码，两项外部能力沿用原安装。旧入口与配置保留恢复资料；普通安装器仍只预览并报告新冲突，不自动覆盖。见 [当前范围](../SCOPE.md) 与 [安装说明](../docs/installation.md)。下列较早的更名和暂缓记录保留为历史。
+当前已接入 26 项仓库技能。2026-11-04 新增手动入口 `$bubugamer-skills:handoff`。此前 2026-11-02 追加 plan-eng-review，保持上游 Codex 自动选择设置，也可用 $bubugamer-skills:plan-eng-review 手动指定。此前 2026-10-29 追加用户明确批准的 grilling，保持上游正常自动选择，也可用 $bubugamer-skills:grilling 手动指定。此前 2026-10-21 用户授权的本机统一接入已完成：21 个已确认技能链接到仓库源码，两项外部能力沿用原安装。旧入口与配置保留恢复资料；普通安装器仍只预览并报告新冲突，不自动覆盖。见 [当前范围](../SCOPE.md) 与 [安装说明](../docs/installation.md)。下列较早的更名和暂缓记录保留为历史。
 
 每个技能保持 name 与 description。agents/openai.yaml 控制手动或自动选择，按 catalog.json 的 manual 属性生成。目录分类与调用方式分别维护；移动目录时保留当前调用设置。
 
@@ -29,3 +29,5 @@ grilling 保留按依赖分轮提问的方法；事实查找使用当前工具�
 plan-eng-review 加载固定上游 Codex 流程，额外代理或模型仅按既有授权调用。运行绑定在本机私有配置，shell 通过技能内 launcher 取得工具与状态环境；不注册整套 gstack、不变更其他来源的安装或调用方式。
 
 2026-11-25 新增 `$bubugamer-skills:review`，保持上游 Codex 正常自动选择，也可手动指定。完整审查与验证流程使用独立固定运行绑定，复用 plan-eng-review 的 launcher；只注册 review，QA 资源为配套参考。默认报告问题与验证证据，修复按当前用户授权；未执行的代理、外部模型及验证覆盖如实标注。
+
+2026-11-29 手动选择 `$bubugamer-skills:subagent-driven-development` 执行已审定计划。实施与审查分别派发，使用当前 Codex 工具和项目授权。固定上游资源见 [运行说明](../skills/engineering/subagent-driven-development/references/runtime.md)。

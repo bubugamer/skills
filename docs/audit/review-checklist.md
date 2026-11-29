@@ -1,6 +1,6 @@
 # 分批技能审查清单
 
-更新日期：2026-11-25。**第一轮原有技能已全部确认处理。** Matt 第二批已确认纳入四项写作技能、grilling 与 handoff。剩余 30 项暂停批量审阅，留作按需检索资料。
+更新日期：2026-11-29。**第一轮原有技能已全部确认处理。** Matt 第二批已确认纳入四项写作技能、grilling 与 handoff。剩余 30 项暂停批量审阅，留作按需检索资料。
 
 2026-10-20 范围补充：当前以仓库版本为审阅与整改对象；本机旧安装统一处理留待全部技能梳理完成后进行，见 [范围约定](../../SCOPE.md)。
 
@@ -10,12 +10,12 @@
 | --- | --- | --- | --- |
 | 第一轮：当前重点 | 原有 32 个不同技能 | 已确认处理 32 项，待审 0 项 | 本轮收尾完成；已知限制继续记录，安装迁移另行处理。 |
 | Matt 第二批历史盘点 | 原有 36 项 Matt 候选 | 已纳入 6 项，余下 30 项供按需查阅 | 收到具体任务后，从相关来源检索。需要纳入时逐项确认。 |
-| 其他外部引入：单列 | gstack plan-eng-review、review | 已明确批准并接入 2 项 | 不计入第一轮或 Matt 候选。 |
+| 其他外部引入：单列 | gstack plan-eng-review、review；Superpowers subagent-driven-development | 已明确批准并接入 3 项 | 不计入第一轮或 Matt 候选。 |
 | 体系维护：单列 | ask-skills | 用户已明确批准加入，保持手动推荐入口 | 不计入原有技能的第一轮待审数量。 |
 
 teach 已经用户明确确认引入，单独保留，不算第一轮原有技能。wait-what 原本就在本地集合，也来自 Matt，归第一轮审阅，第二批不重复列入。
 
-## 已审阅并保留在用途目录：27 项
+## 已审阅并保留在用途目录：28 项
 
 | Skill | 当前目录 | 来源或角色 |
 | --- | --- | --- |
@@ -46,13 +46,14 @@ teach 已经用户明确确认引入，单独保留，不算第一轮原有技�
 | `handoff` | productivity | Matt 已确认引入并安装，手动生成供接手方阅读的会话交接文档。 |
 | `plan-eng-review` | engineering | gstack 已确认引入并安装；结合原代码审查整改方案、影响范围与验证覆盖。 |
 | `review` | engineering | gstack 已确认引入；实施后核对原计划、代码风险与实际效果，默认只报告，修复按用户决定。 |
+| `subagent-driven-development` | engineering | Superpowers 已确认引入。手动选择，逐项开发、独立审查并记录证据。 |
 
 其他已确认处理：
 
 - **brief**：迁到定时任务项目，方法与消息源已保存，调度尚未实现。
 - **OpenAI 官方 14 项**：imagegen、pdf 已先前确认沿用官方；本轮另按用户规则直接跳过 `cloudflare-deploy`、`gh-address-comments`、`gh-fix-ci`、`jupyter-notebook`、`openai-docs`、`playwright`、`playwright-interactive`、`screenshot`、`security-best-practices`、`security-threat-model`、`transcribe`、`vercel-deploy`。全部不纳入个人集合，仅保留 [处理依据](openai-official-exclusions.md)，本机安装暂不处理。
 
-第一轮已确认处理 32 项：原有保留 17 项、brief 迁出 1 项、官方跳过 14 项。提前确认的 teach、体系新增 ask-skills 及第二批四项写作技能、grilling 与 handoff 均计为扩展，另有 2026-11-02 明确批准的 gstack plan-eng-review，另有 2026-11-25 明确批准的 gstack review，因此个人集合已审阅保留共 27 项，其中 agent-browser 和 find-skills 仅登记外部工具，不包含可发布源码。批量跳过依据用户授权与来源，不表示已完成这些技能的逐项内容审阅或行为验证。
+第一轮已确认处理 32 项：原有保留 17 项、brief 迁出 1 项、官方跳过 14 项。提前确认的 teach、体系新增 ask-skills 及第二批四项写作技能、grilling 与 handoff 均计为扩展，另有 2026-11-02 明确批准的 gstack plan-eng-review，另有 2026-11-25 明确批准的 gstack review，另有 2026-11-29 明确批准的 Superpowers subagent-driven-development，个人集合已审阅保留共 28 项，其中 agent-browser 和 find-skills 仅登记外部工具，不包含可发布源码。批量跳过依据用户授权与来源，不表示已完成这些技能的逐项内容审阅或行为验证。
 
 ## 第一轮已确认处理：32 项
 
@@ -101,11 +102,13 @@ teach 已经用户明确确认引入，单独保留，不算第一轮原有技�
 | --- | --- | --- | --- |
 | `teach` | Matt 候选／已确认引入 | 已读原版并讨论用途，用户明确同意纳入；已按要求恢复完整英文正文，独立、手动调用。 | [独立纳入与英文恢复](reading-learning-review.md) |
 
-## 其他外部引入：plan-eng-review、review、review
+## 其他外部引入：gstack 与 Superpowers
 
 2026-11-02 用户明确批准 gstack plan-eng-review，归 engineering，仓库入口与本地均已接入。完整上游 Codex 运行文件单独保留，不安装其他 gstack 技能；[来源、适配与验证](plan-eng-review-adoption.md)。本项不计入第一轮原有 32 项、Matt 第二批候选或体系维护入口。
 
 2026-11-25 用户在比较 gstack review 与 Matt code-review 后明确批准安装 review 并纳入项目，归 engineering。完整英文流程及必要 QA 参考保留在私有固定运行目录，仅注册 review；默认只报告审查与验证结果，修复按用户当前授权。见 [纳入记录](review-adoption.md)。本项不改变第一轮与 Matt 历史盘点数量。
+
+2026-11-29 用户明确批准 Superpowers subagent-driven-development，归 engineering 并安装本地。用于按已审定计划逐项测试、开发和独立审查，保留恢复记录。关键验收失败时保留阻塞，中文回复。 [纳入记录](subagent-driven-development-adoption.md)。
 
 ## 第二批已确认纳入：6 项
 

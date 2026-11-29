@@ -1,0 +1,6 @@
+interface:
+  display_name: "Subagent-Driven Development"
+  short_description: "Implement and independently review each plan task"
+  default_prompt: "Use $subagent-driven-development to help with this task: 按这份已审定的实施计划逐项开发和验证。每项由独立代理核对方案和代码，最后检查整体效果。"
+policy:
+  allow_implicit_invocation: false
