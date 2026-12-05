@@ -1265,7 +1265,58 @@
           "result": "基于适配程度的首选和可用备选。"
         }
       ]
+    },
+    {
+      "name": "make-deck",
+      "category": "productivity",
+      "decision": "keep",
+      "role": "task-entry",
+      "source": "local-customization",
+      "origin": "Original presentation workflow designed and approved in conversation on 2026-12-04",
+      "source_sha256": "dd63b36639ab174c63be6b64a316119daa7012b51a85e04c0948a6fc0d18bf73",
+      "path": "skills/productivity/make-deck",
+      "manual": true,
+      "release": true,
+      "updated_at": "2026-12-05",
+      "review": {
+        "status": "user-approved",
+        "admission_status": "user-approved",
+        "approved_at": "2026-12-04",
+        "approval_basis": "用户逐项确认完整制作流程并明确表示「好的，我没问题了，制作这个skill吧」。",
+        "audit": "docs/audit/make-deck-adoption.md"
+      },
+      "purpose": "共同策划演示文稿、审定逐页稿与真实样张、制作可编辑 PPT",
+      "reason": "此前只有三个分享意图就开始生成全套幻灯片。这个入口把逐页内容和真实样张的决定留给讲者，固定模板和已定稿的内容可以直接沿用。[设计取舍及来源](../audit/make-deck-adoption.md)。",
+      "example": "我想向同事介绍我的 skills，并带大家练一次，先帮我把这场分享想清楚。",
+      "done": "按用户指定的阶段交付。制作全套时，逐页内容与样式已经确认或明确委托，完成可编辑演示文稿并核对内容、排版和现场练习。",
+      "compare": "grilling 适用于一般想法访谈；已有明确修改要求或只需排版时，可直接使用当前环境的 Presentations",
+      "inputs": "可以从想法、讲稿或模板开始。[内置模板库](../../skills/productivity/make-deck/assets/templates/README.md)列出已经逐套审阅的样式。每套保存一份可编辑的 PowerPoint 母稿、一份排版说明，以及封面和正文两张预览图。用户提供的 PPT 模板或截图只用于本次制作。样张与成稿使用当前环境的 Presentations 能力",
+      "dependencies": [],
+      "interface": {
+        "display_name": "Make Deck",
+        "short_description": "Co-design a talk from idea to editable slides"
+      },
+      "usage_scenarios": [
+        {
+          "situation": "只有三个分享意图，内容和受众待梳理",
+          "prompt": "$make-deck 想讲什么是 skill、我的 skills 和现场练习，先帮我把这场分享想清楚。",
+          "assistance": "查已有材料，分轮厘清听众和目标，再把主线和实际文案展开成整稿供修改。",
+          "result": "可整篇审阅的逐页稿，审定后用真实正文打样。"
+        },
+        {
+          "situation": "逐页稿已定，已有公司模板",
+          "prompt": "$make-deck 逐页稿已定，用公司模板先排最难读的图表页让我看，确认后做整套。",
+          "assistance": "沿用定稿，在目标工具里排一张真实样张；按确认结果制作并检查全套。",
+          "result": "可查看的样张，确认后交付可编辑演示文稿。"
+        },
+        {
+          "situation": "投研讲稿已定，只想好了白底红黑配色",
+          "prompt": "$make-deck 先让我看封面和行业对比页，看看哪种排版适合在投影上讲。",
+          "assistance": "查内置库，用相同的讲稿和数字打样。库中没有合适模板时，可为当次设计样张。",
+          "result": "可并排比较的封面和正文样张，选定后仍可调整字体、颜色与布局。"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-11-29"
+  "updated_at": "2026-12-05"
 }

@@ -10,7 +10,7 @@
 
 ## 按场景选技能
 
-以下覆盖已确认保留的 28 个技能、63 个代表场景。按具体需求检索候选技能，正式收录后补入此表。历史盘点见 [分批审查清单](docs/audit/review-checklist.md)。brief 已迁到独立定时任务项目。
+以下覆盖已确认保留的 29 个技能、66 个代表场景。按具体需求检索候选技能，正式收录后补入此表。历史盘点见 [分批审查清单](docs/audit/review-checklist.md)。brief 已迁到独立定时任务项目。
 
 | 具体场景 | 你可以怎样提出要求 | 用哪个 skill | AI 会怎样协助 | 最终产出 |
 | --- | --- | --- | --- | --- |
@@ -77,10 +77,13 @@
 | 不确定已有技能里该选哪一个 | `$ask-skills` 我想理解一篇文章并整理阅读笔记，应该用哪个技能？ | [ask-skills](docs/productivity/ask-skills.md) | 从当前路由给出首选、必要备选、选择理由、输入条件和一句可直接使用的请求。 | 明确的技能建议和下一步用法。 |
 | 几个技能用途接近，想先确认分工 | `$ask-skills` 比较 read、teach 和 wiki，告诉我当前任务该用哪个，先只推荐。 | [ask-skills](docs/productivity/ask-skills.md) | 结合用户意图及已有选择解释边界，区分已收录能力、外部依赖与候选，保留手动调用要求。 | 针对当前任务的选择依据，不自动启动目标技能。 |
 | 需要从已有技能和外部来源中选择发布前验收能力 | `$ask-skills` 我需要跑完浏览器中的业务流程做发布前验收，请比较已有能力与 gstack 等外部候选。 | [ask-skills](docs/productivity/ask-skills.md) | 核对现有技能与相关上游入口的能力、依赖和当前收录状态。 | 基于适配程度的首选和可用备选。 |
+| 只有三个分享意图，内容和受众待梳理 | `$make-deck` 想讲什么是 skill、我的 skills 和现场练习，先帮我把这场分享想清楚。 | [make-deck](docs/productivity/make-deck.md) | 查已有材料，分轮厘清听众和目标，再把主线和实际文案展开成整稿供修改。 | 可整篇审阅的逐页稿，审定后用真实正文打样。 |
+| 逐页稿已定，已有公司模板 | `$make-deck` 逐页稿已定，用公司模板先排最难读的图表页让我看，确认后做整套。 | [make-deck](docs/productivity/make-deck.md) | 沿用定稿，在目标工具里排一张真实样张；按确认结果制作并检查全套。 | 可查看的样张，确认后交付可编辑演示文稿。 |
+| 投研讲稿已定，只想好了白底红黑配色 | `$make-deck` 先让我看封面和行业对比页，看看哪种排版适合在投影上讲。 | [make-deck](docs/productivity/make-deck.md) | 查内置库，用相同的讲稿和数字打样。库中没有合适模板时，可为当次设计样张。 | 可并排比较的封面和正文样张，选定后仍可调整字体、颜色与布局。 |
 
 ## 当前集合
 
-最初盘点的 32 项原有技能已完成第一轮处理，待审 0 项。新增能力按具体需求检索，Matt 剩余候选留作参考。ask-skills 单列为体系维护项。当前维护 26 个源码技能（其中 10 项上游适配）及 2 项外部依赖说明；默认发布 26 项。目录按用途分类，审阅和已知问题单独记录。进度见 [分批审查清单](docs/audit/review-checklist.md)，名称与已有安装迁移见 [安装说明](docs/installation.md)。
+最初盘点的 32 项原有技能已完成第一轮处理，待审 0 项。新增能力按具体需求检索，Matt 剩余候选留作参考。ask-skills 单列为体系维护项。当前维护 27 个源码技能（其中 10 项上游适配）及 2 项外部依赖说明；默认发布 27 项。目录按用途分类，审阅和已知问题单独记录。进度见 [分批审查清单](docs/audit/review-checklist.md)，名称与已有安装迁移见 [安装说明](docs/installation.md)。
 
 | 分类 | 作用 | 目录 |
 | --- | --- | --- |
@@ -134,6 +137,7 @@
 | [grilling](docs/productivity/grilling.md) | 通过分轮追问澄清想法、方案与关键取舍 | `$grilling` |
 | [handoff](docs/productivity/handoff.md) | 把当前会话整理成交接文档供下一位 agent 接手 | `$handoff` |
 | [ask-skills](docs/productivity/ask-skills.md) | 选择合适的 skill | `$ask-skills` |
+| [make-deck](docs/productivity/make-deck.md) | 共同策划演示文稿、审定逐页稿与真实样张、制作可编辑 PPT | `$make-deck` |
 
 ## 维护
 

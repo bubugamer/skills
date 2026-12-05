@@ -20,5 +20,6 @@
 | [grilling](../../docs/productivity/grilling.md) | 通过分轮追问澄清想法、方案与关键取舍 | 默认发布 |
 | [handoff](../../docs/productivity/handoff.md) | 把当前会话整理成交接文档供下一位 agent 接手 | 默认发布 |
 | [ask-skills](../../docs/productivity/ask-skills.md) | 选择合适的 skill | 默认发布 |
+| [make-deck](../../docs/productivity/make-deck.md) | 共同策划演示文稿、审定逐页稿与真实样张、制作可编辑 PPT | 默认发布 |
 
 按用途归类；用户审阅状态、已知问题和默认发布设置分别记录，目录存在不表示已经审阅通过。

@@ -1,5 +1,13 @@
 # 变更记录
 
+## 2026-12-05
+
+- 更新 make-deck 的选模板、打样和成稿微调流程，建立[内置模板目录与收录说明](skills/productivity/make-deck/assets/templates/README.md)。每套模板先看真实样张，逐套确认后再入库。
+
+## 2026-12-04
+
+- 新增手动入口 make-deck。支持从粗略想法编排演讲、修订完整逐页稿、用真实正文确认样张，再制作可编辑演示文稿。方法取舍见[设计与纳入记录](docs/audit/make-deck-adoption.md)。
+
 ## 2026-11-29
 
 - 纳入并安装 Superpowers subagent-driven-development，用于逐项开发、独立审查与验证记录。支持从原计划恢复进度。

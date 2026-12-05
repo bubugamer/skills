@@ -1,0 +1,42 @@
+{
+  "source": "local-customization",
+  "origin": "Original presentation workflow designed and approved in conversation on 2026-12-04",
+  "source_sha256": "dd63b36639ab174c63be6b64a316119daa7012b51a85e04c0948a6fc0d18bf73",
+  "source_hash_scope": "Initial independently authored SKILL.md",
+  "snapshot_date": "2026-12-04",
+  "adapted_at": "2026-12-05",
+  "adapted_entrypoint_sha256": "dfdb454cf044107bde73217609c3ac8d331ffa7699520cb5caf31a748fee4b9d",
+  "method_references": [
+    {
+      "name": "PPT Master refine_spec",
+      "url": "https://github.com/hugohe3/ppt-master/blob/bb99adb650d0f99802ca0b2cd41749e5c57f38da/skills/ppt-master/workflows/stages/refine-spec.md",
+      "sha256": "71ff3dc35c9fb23bdb2c31e82b3332d2763be250d050c0aaa71d319e85355868",
+      "use": "Default, revisable whole-plan review before visual production"
+    },
+    {
+      "name": "Frontend Slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/plugins/frontend-slides/skills/frontend-slides/SKILL.md",
+      "sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+      "use": "Use the same real content for comparing rendered alternatives"
+    },
+    {
+      "name": "Polished Presentations",
+      "url": "https://github.com/simonmesmith/agent-skills/blob/edff645fd97e1e77fc5a040be230bd0e2fe99335/skills/polished-presentations/SKILL.md",
+      "sha256": "f0e8b394618ce6ab1fdc11f5d0485532111f8fc5f93cb6eb06da7c60ba2ba869",
+      "use": "Audience-facing slide copy, evidence and speaking cues"
+    },
+    {
+      "name": "grilling",
+      "url": "https://github.com/mattpocock/skills/blob/59db609eb1e18aaf59b63284d0e52255aff0c63c/skills/productivity/grilling/SKILL.md",
+      "sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
+      "use": "Resolve dependent decisions in rounds and look up available facts"
+    }
+  ],
+  "runtime": "Use the currently available Presentations skill for rendering samples, editable production and verification.",
+  "adaptation": "本仓库独立编写。整稿可修订，教学练习在交付前试走。按用户 2026-12-05 的反馈区分经审阅的内置模板与仅限当次使用的用户模板，默认用真实封面和难排正文打样，支持局部或全局微调。模板保存约定由本仓库制定。第三方技能仅作方法参考。",
+  "admission": {
+    "status": "user-approved",
+    "date": "2026-12-04",
+    "basis": "用户逐项确认完整制作流程并明确表示「好的，我没问题了，制作这个skill吧」。"
+  }
+}

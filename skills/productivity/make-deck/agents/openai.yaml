@@ -1,0 +1,6 @@
+interface:
+  display_name: "Make Deck"
+  short_description: "Co-design a talk from idea to editable slides"
+  default_prompt: "Use $make-deck to help with this task: 我想向同事介绍我的 skills，并带大家练一次，先帮我把这场分享想清楚。"
+policy:
+  allow_implicit_invocation: false
