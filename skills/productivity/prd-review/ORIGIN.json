@@ -1,0 +1,25 @@
+{
+  "source": "upstream-adapted",
+  "origin": "https://github.com/yihannangua/prd-review-skill/tree/2968f7dac1a741ade8574efd0deb4db539dfad99/prd-review",
+  "source_sha256": "92bebd6b4f1991dfda1107e3cba8fc7651c6c21150fe980437d880f32f529812",
+  "snapshot_date": "2026-12-05",
+  "upstream_commit": "2968f7dac1a741ade8574efd0deb4db539dfad99",
+  "adaptation": "保留英文入口和七份原始参考文档，入口末尾追加 Reply in Chinese.。沿用中文名称、简介和提示词，补齐 $ 调用名，按仓库格式生成 Codex 配置。保留 MIT 许可，新增本地用例。参考文档及许可仅规范文件末尾空行，上游指纹按原文件记录。",
+  "adapted_at": "2026-12-05",
+  "adapted_entrypoint_sha256": "d72ae9634214c98fe42a4483fc6ba4a59dc9f95ff4513c6ef758850681c458e2",
+  "upstream_agent_metadata_sha256": "92000966f6f7fd8d7028023dece9c9d2ad92c01c72c5c5bebf186ffa5c811786",
+  "upstream_references_sha256": {
+    "references/business-rule-checklist.md": "b8becb23f406ca6a358cfc371304458c784cbf82277dd3c55dd53f8e1c6c9833",
+    "references/cross-module-checklist.md": "f1b6de50faaaae1089ac85db50de09366f36c95df012e075b03aaec5fbd56eb5",
+    "references/issue-taxonomy.md": "e2c875bd5c759a3535ef2b07cee92efa94d45a1d7c1e6d8297a2f5364573a3b3",
+    "references/module-review-template.md": "d759e500ce019b0653d39c1413aa62cd213e0c66b5be1c82b2d40aba31fc2fbc",
+    "references/report-template.md": "6b7f2084537808a632e4eaff1fe7a3d489489e13257adc63b4a7cb3115a29afc",
+    "references/requirement-quality-checklist.md": "3034197d740183c9d6194aa0ff5e49c62d1b1bb9f89773210f827c637a86cbd6",
+    "references/review-framework.md": "a57ff298c77dde51d2386b5f847b691768c9fb76c6463a966c8eae13012fd48c"
+  },
+  "admission": {
+    "status": "user-approved",
+    "date": "2026-12-05",
+    "basis": "用户比较现有工程审查和产品需求评审后，明确要求安装 prd-review 并更新个人技能仓库。本次仅批准该项。"
+  }
+}

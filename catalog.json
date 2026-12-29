@@ -1316,6 +1316,53 @@
           "result": "可并排比较的封面和正文样张，选定后仍可调整字体、颜色与布局。"
         }
       ]
+    },
+    {
+      "name": "prd-review",
+      "category": "productivity",
+      "purpose": "评审 PRD 的业务逻辑、跨模块规则与验收条件",
+      "decision": "keep",
+      "source": "upstream-adapted",
+      "origin": "https://github.com/yihannangua/prd-review-skill/tree/2968f7dac1a741ade8574efd0deb4db539dfad99/prd-review",
+      "source_sha256": "92bebd6b4f1991dfda1107e3cba8fc7651c6c21150fe980437d880f32f529812",
+      "path": "skills/productivity/prd-review",
+      "manual": false,
+      "interface": {
+        "display_name": "PRD 深度评审",
+        "short_description": "深入理解 PRD 和需求文档，发现业务规则、模块关系、异常流程与可测试性问题。",
+        "default_prompt": "使用 $prd-review 深度评审当前需求文档。请先理解业务模式、模块功能、数据关系和模块间规则，再指出错误、遗漏、冲突、歧义和不可测试问题，并给出详细修改建议和建议补充文案。"
+      },
+      "dependencies": [],
+      "release": true,
+      "release_reason": "已确认收录并安装，可直接指定或按需求评审意图匹配。",
+      "updated_at": "2026-12-05",
+      "reason": "在开发前从产品和测试角度找出规则冲突、缺失决策和不可验收的需求。保留上游评审方法及报告模板，默认中文回复。见[来源、取舍与验证](../audit/prd-review-adoption.md)。",
+      "example": "评审这份 PRD，找出业务规则冲突与缺失的验收场景，先只给建议。",
+      "done": "关键问题可定位到原文，标明影响、优先级、修改建议和验收场景。区分明示、推断、缺失和待确认事项，说明能否进入开发及未核实的范围。",
+      "compare": "grilling 通过追问澄清决策，prd-review 检查已有需求，plan-eng-review 结合代码审工程方案，review 核对实际实现",
+      "inputs": "提供可读的 PRD 或产品方案及相关规则。纯文本无需代码仓库，Word、PDF 或图表需要相应读取能力。缺少附件时标明覆盖缺口，文档结论不证明实现效果",
+      "review": {
+        "status": "user-approved",
+        "admission_status": "user-approved",
+        "approved_at": "2026-12-05",
+        "approval_basis": "用户比较现有工程审查和产品需求评审后，明确要求安装 prd-review 并更新个人技能仓库。本次仅批准该项。",
+        "audit": "docs/audit/prd-review-adoption.md",
+        "verified_scope": "核对固定来源、七份参考资料、许可、安装和 Codex 发现情况。用例用于回归检查，未经真实产品项目评测。"
+      },
+      "usage_scenarios": [
+        {
+          "situation": "PRD 写好后，判断能否交给开发",
+          "prompt": "$prd-review 评审这份 PRD，按严重程度列出业务规则冲突、缺失决策和修改建议，先不要改原文。",
+          "assistance": "还原用户、业务对象与流程，区分原文、推断和缺失信息，逐项定位问题。",
+          "result": "能否进入开发的结论、阻塞问题和待产品确认的清单。"
+        },
+        {
+          "situation": "多个模块共同处理取消、超时和重试",
+          "prompt": "$prd-review 对照任务和通知两节，检查取消后是否仍会追问，补充异常路径的验收用例。",
+          "assistance": "交叉核对状态、权限与后续动作，标明规则缺口并给出可测试的建议。",
+          "result": "跨模块冲突、建议文案和包含前提、操作、预期结果的用例。"
+        }
+      ]
     }
   ],
   "updated_at": "2026-12-05"

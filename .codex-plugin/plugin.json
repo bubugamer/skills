@@ -33,6 +33,7 @@
     "./skills/productivity/grilling",
     "./skills/productivity/handoff",
     "./skills/productivity/ask-skills",
-    "./skills/productivity/make-deck"
+    "./skills/productivity/make-deck",
+    "./skills/productivity/prd-review"
   ]
 }

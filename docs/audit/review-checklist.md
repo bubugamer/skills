@@ -1,6 +1,6 @@
 # 分批技能审查清单
 
-更新日期：2026-12-04。**第一轮原有技能已全部确认处理。** Matt 第二批已确认纳入四项写作技能、grilling 与 handoff。剩余 30 项暂停批量审阅，留作按需检索资料。
+更新日期：2026-12-05。**第一轮原有技能已全部确认处理。** Matt 第二批已确认纳入四项写作技能、grilling 与 handoff。剩余 30 项暂停批量审阅，留作按需检索资料。
 
 2026-10-20 范围补充：当前以仓库版本为审阅与整改对象；本机旧安装统一处理留待全部技能梳理完成后进行，见 [范围约定](../../SCOPE.md)。
 
@@ -10,13 +10,13 @@
 | --- | --- | --- | --- |
 | 第一轮：当前重点 | 原有 32 个不同技能 | 已确认处理 32 项，待审 0 项 | 本轮收尾完成；已知限制继续记录，安装迁移另行处理。 |
 | Matt 第二批历史盘点 | 原有 36 项 Matt 候选 | 已纳入 6 项，余下 30 项供按需查阅 | 收到具体任务后，从相关来源检索。需要纳入时逐项确认。 |
-| 其他外部引入：单列 | gstack plan-eng-review、review；Superpowers subagent-driven-development | 已明确批准并接入 3 项 | 不计入第一轮或 Matt 候选。 |
+| 其他外部引入：单列 | gstack plan-eng-review、review；Superpowers subagent-driven-development、yihannangua prd-review | 已明确批准并接入 4 项 | 不计入第一轮或 Matt 候选。 |
 | 按需定制：单列 | make-deck | 已确认创建 1 项 | 归属与验证见[纳入记录](make-deck-adoption.md)。 |
 | 体系维护：单列 | ask-skills | 用户已明确批准加入，保持手动推荐入口 | 不计入原有技能的第一轮待审数量。 |
 
 teach 已经用户明确确认引入，单独保留，不算第一轮原有技能。wait-what 原本就在本地集合，也来自 Matt，归第一轮审阅，第二批不重复列入。
 
-## 已审阅并保留在用途目录：29 项
+## 已审阅并保留在用途目录：30 项
 
 | Skill | 当前目录 | 来源或角色 |
 | --- | --- | --- |
@@ -49,13 +49,14 @@ teach 已经用户明确确认引入，单独保留，不算第一轮原有技�
 | `review` | engineering | gstack 已确认引入；实施后核对原计划、代码风险与实际效果，默认只报告，修复按用户决定。 |
 | `subagent-driven-development` | engineering | Superpowers 已确认引入。手动选择，逐项开发、独立审查并记录证据。 |
 | `make-deck` | productivity | 用户确认定制，手动共编逐页稿、确认真实样张并制作可编辑演示文稿。[纳入记录](make-deck-adoption.md) |
+| `prd-review` | productivity | 已批准并安装，评审业务规则、跨模块流程与验收条件。[纳入记录](prd-review-adoption.md) |
 
 其他已确认处理：
 
 - **brief**：迁到定时任务项目，方法与消息源已保存，调度尚未实现。
 - **OpenAI 官方 14 项**：imagegen、pdf 已先前确认沿用官方；本轮另按用户规则直接跳过 `cloudflare-deploy`、`gh-address-comments`、`gh-fix-ci`、`jupyter-notebook`、`openai-docs`、`playwright`、`playwright-interactive`、`screenshot`、`security-best-practices`、`security-threat-model`、`transcribe`、`vercel-deploy`。全部不纳入个人集合，仅保留 [处理依据](openai-official-exclusions.md)，本机安装暂不处理。
 
-第一轮已确认处理 32 项：原有保留 17 项、brief 迁出 1 项、官方跳过 14 项。提前确认的 teach、体系新增 ask-skills 及第二批四项写作技能、grilling 与 handoff 均计为扩展，另有 2026-11-02 明确批准的 gstack plan-eng-review，另有 2026-11-25 明确批准的 gstack review，另有 2026-11-29 明确批准的 Superpowers subagent-driven-development，以及 2026-12-04 确认定制的 make-deck，个人集合已审阅保留共 29 项，其中 agent-browser 和 find-skills 仅登记外部工具，不包含可发布源码。批量跳过依据用户授权与来源，不表示已完成这些技能的逐项内容审阅或行为验证。
+第一轮已确认处理 32 项：原有保留 17 项、brief 迁出 1 项、官方跳过 14 项。提前确认的 teach、体系新增 ask-skills 及第二批四项写作技能、grilling 与 handoff 均计为扩展，另有 2026-11-02 明确批准的 gstack plan-eng-review，另有 2026-11-25 明确批准的 gstack review，另有 2026-11-29 明确批准的 Superpowers subagent-driven-development，以及 2026-12-04 确认定制的 make-deck，2026-12-05 新增 prd-review。个人集合已审阅保留共 30 项，其中 agent-browser 和 find-skills 仅登记外部工具，不包含可发布源码。批量跳过依据用户授权与来源，不表示已完成这些技能的逐项内容审阅或行为验证。
 
 ## 第一轮已确认处理：32 项
 

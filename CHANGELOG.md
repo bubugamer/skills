@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- 收录 [prd-review](docs/productivity/prd-review.md)，支持开发前审查需求逻辑、跨模块一致性和验收场景。
+
 - 更新 make-deck 的选模板、打样和成稿微调流程，建立[内置模板目录与收录说明](skills/productivity/make-deck/assets/templates/README.md)。每套模板先看真实样张，逐套确认后再入库。
 
 ## 2026-12-04

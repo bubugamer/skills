@@ -25,3 +25,5 @@ skill-creator 的创建及评测方法参考 [Anthropic skills](https://github.c
 2026-11-29 用户批准引入 [Superpowers subagent-driven-development](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development)。固定版本 7.0.2，保留作者 Jesse Vincent 的 MIT 许可。完整英文流程与配套文件保存在私有上游 checkout，公共仓库提供 Codex 入口和适配。
 
 make-deck 为本仓库独立编写。方法参考 Matt Pocock 的 grilling、Polished Presentations、PPT Master 和 Frontend Slides，制作时直接使用当前环境提供的 Presentations。逐项取舍及固定版本见[来源记录](skills/productivity/make-deck/ORIGIN.json)。
+
+[prd-review](https://github.com/yihannangua/prd-review-skill/tree/2968f7dac1a741ade8574efd0deb4db539dfad99/prd-review) 由 yihannangua 发布，Copyright (c) 2026 yihannangua。保留[MIT 许可](skills/productivity/prd-review/LICENSE.txt)、英文评审流程和七份参考文档。中文回复和 Codex 配置调整见[来源记录](skills/productivity/prd-review/ORIGIN.json)。
